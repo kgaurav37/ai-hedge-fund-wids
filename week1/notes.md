@@ -1,0 +1,5 @@
+The LLM retrieved the P/E ratio, profit margin and debt-to-equity ratio for both TCS and Infosys using yfinance. It concluded that TCS is more profitable based on its higher profit margin. However, it did not explicitly discuss the other two ratios.
+
+On analysing the results, I found that TCS has a higher P/E ratio, which could indicate higher growth expectations or a relatively expensive valuation. Infosys, on the other hand, has a slightly lower debt-to-equity ratio, indicating lower financial leverage relative to shareholders' equity. Also, while TCS has a higher profit margin, this metric is relative to revenue. Since the actual revenue figures were not considered, we cannot conclude that TCS generates higher total net profit.
+
+This assignment helped me understand how an LLM can use real financial data to answer subjective questions about real-world situations. It also showed me that retrieving data is only one part of the process; interpreting the data correctly and understanding the limitations of each metric is equally important.
